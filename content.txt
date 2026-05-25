@@ -1,0 +1,38 @@
+# HOW TO ADD REAL IMAGES
+
+Replace placeholders like this:
+
+```html
+<div class="gallery-item large">
+  <img src="photos/gallery1.jpg" alt="Memory">
+</div>
+```
+
+Then add this CSS:
+
+```css
+.hero-placeholder img,
+.gallery-item img,
+.gift-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+```
+
+---
+# FOLDER STRUCTURE
+
+```plaintext
+project/
+│
+├── index.html
+├── styles.css
+├── script.js
+└── photos/
+    ├── hero.jpg
+    ├── gallery1.jpg
+    ├── gallery2.jpg
+    ├── gallery3.jpg
+    └── gifts.jpg
+```
